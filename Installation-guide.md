@@ -57,6 +57,6 @@ Note that you still need to configure some settings to enable WiFi connection (s
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/7c3ecab4-e525-4afb-bdf4-907c76702c5a)
 
 Note that MQTT dispatcher will not work without the ESP32 manager and a WiFi connection.
-You must also configure some settings. (see [MQTT_dispatcher_config.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/MQTT_dispatcher_config.h).
+You must also configure some settings. (see [MQTT_dispatcher_config.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/MQTT_dispatcher_config.h)).
 
 
