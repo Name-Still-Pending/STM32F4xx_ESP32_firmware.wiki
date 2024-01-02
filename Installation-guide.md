@@ -38,6 +38,12 @@ With this, your USART is configured.
 
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/f98086c3-7f4c-4587-9da1-93c461ca4351)
 
-2. Include 
+2. Include [usart_rx_queue.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/usart_rx_queue.h) in **stm32f4xx_it.x** put the **USART_QUEUE_RX_ISR_SNIPPET** into your chosen USART's interrupt service routine.
+
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/05812892-15d7-49f9-8981-4a1bb6449b76)
+
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/cf94e6e5-bd3c-44e8-b44d-f5ac6737e522)
+
+
 
 
