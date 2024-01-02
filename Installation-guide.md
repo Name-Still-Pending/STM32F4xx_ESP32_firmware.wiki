@@ -34,11 +34,11 @@ With this, your USART is configured.
 
 ## 3. Code editing
 
-1. Define which U(S)ART device you're using, with a predef in your main.h file.
+1. Define which U(S)ART device you're using, with a predef in your **main.h** file.
 
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/f98086c3-7f4c-4587-9da1-93c461ca4351)
 
-2. Include [usart_rx_queue.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/usart_rx_queue.h) in **stm32f4xx_it.x** put the **USART_QUEUE_RX_ISR_SNIPPET** into your chosen USART's interrupt service routine.
+2. Include [usart_rx_queue.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/usart_rx_queue.h) in **stm32f4xx_it.x** put the **USART_QUEUE_RX_ISR_SNIPPET** macro into your chosen USART's interrupt service routine.
 
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/05812892-15d7-49f9-8981-4a1bb6449b76)
 
