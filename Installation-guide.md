@@ -9,7 +9,7 @@ git submodule add https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware
 ```
 The folder STM32F4xx_ESP32_firmware should appear in your project explorer (after you refresh the project)
 
-![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/a1a4a041-d1d5-48e9-b485-fa253944fd59)
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/a1a4a041-d1d5-48e9-b485-fa253944fd59))
 
 Make sure its subdirectories 'Include' and 'Src' aren't excluded from build and that they are added to include paths.
 
