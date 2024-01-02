@@ -20,4 +20,24 @@ Make sure its subdirectories 'Include' and 'Src' aren't excluded from build and 
 
 ## 2. Configuring USART
 For this example, we will be using USART2 with PA2 as TX and PA3 as RX.
-### 2.1 
+### 2.1 Settings
+Set your chosen USART to asynchronous mode and configure it like so:
+
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/b741b9d7-0524-4e7f-86fe-60235a7f6be1)
+
+### 2.2 Interrupts
+Enable global interrupts. Check your NVIC configuration to make sure they are enabled.
+
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/63c50736-cb54-41d0-8d63-ab0f33a81e38)
+
+With this, your USART is configured.
+
+## 3. Code editing
+
+1. Define which U(S)ART device you're using, with a predef in your main.h file.
+
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/f98086c3-7f4c-4587-9da1-93c461ca4351)
+
+2. Include 
+
+
