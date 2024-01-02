@@ -51,7 +51,7 @@ With this, your USART is configured.
 
 Note that you still need to configure some settings to enable WiFi connection (see [esp32_manager_config.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/esp32_manager_config.h).
 
-4. To enable the use of MQTT dispatcher, include [MQTT_dispatcher.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/MQTT_dispatcher.h) in your **main.c** and call **mqtt_init()**.
+4. To enable the use of MQTT dispatcher, include [MQTT_dispatcher.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/MQTT_dispatcher.h)) in your **main.c** and call **mqtt_init()**.
 
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/4fa6c860-4130-476a-b9fa-049343756387)
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/7c3ecab4-e525-4afb-bdf4-907c76702c5a)
