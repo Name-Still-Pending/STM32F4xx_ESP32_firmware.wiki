@@ -41,14 +41,19 @@ With this, your USART is configured.
 2. Include [usart_rx_queue.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/usart_rx_queue.h) in **stm32f4xx_it.x** put the **USART_QUEUE_RX_ISR_SNIPPET** macro into your chosen USART's interrupt service routine.
 
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/05812892-15d7-49f9-8981-4a1bb6449b76)
-
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/cf94e6e5-bd3c-44e8-b44d-f5ac6737e522)
 
-3. Include [esp32_manager.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/esp32manager.h) in your **main.c**, add the **EXTERN_TASK_HANDLES** macro to your private variables section, and call **esp32_init(&<your_chosen_uart_handle>)** in **main()** (before osKernelStart()). You should check the function's output to make sure it executed successfully.
+3. Include [esp32_manager.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/esp32_manager.h) in your **main.c**, add the **EXTERN_TASK_HANDLES** macro to your private variables section, and call **esp32_init(&<your_chosen_uart_handle>)** in **main()** (before osKernelStart()). You should check the function's output to make sure it executed successfully.
 
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/a274e6c4-77a1-48a7-bf78-f3be7839c143)
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/a55449ad-bc69-4d26-b0b9-89b17bff10f9)
 ![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/ba0cc93e-0ee3-4bb9-8778-029b61f290ef)
+
+4. To enable the use of MQTT dispatcher, include [MQTT_dispatcher.h](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/blob/main/Include/MQTT_dispatcher.h) in your **main.c** and call **mqtt_init()**.
+
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/4fa6c860-4130-476a-b9fa-049343756387)
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/7c3ecab4-e525-4afb-bdf4-907c76702c5a)
+
 
 
 
