@@ -1,8 +1,22 @@
 ## 1. Including files
 Clone this repository into your project directory:
 ```
-git clone
+git clone https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware.git
 ```
+Or add it as a submodule, if you're working in a repository:
+```
+git submodule add https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware.git
+```
+The folder STM32F4xx_ESP32_firmware should appear in your project explorer (after you refresh the project)
+
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/a1a4a041-d1d5-48e9-b485-fa253944fd59)
+
+Make sure its subdirectories 'Include' and 'Src' aren't excluded from build and that they are added to include paths.
+
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/9d7b70ae-bce2-4228-9edf-a3a76605b584)
+
+![slika](https://github.com/Name-Still-Pending/STM32F4xx_ESP32_firmware/assets/60173410/57c52c0c-3755-4b75-baca-88375e4a7404)
+
 
 ## 2. Configuring USART
 For this example, we will be using USART2 with PA2 as TX and PA3 as RX.
